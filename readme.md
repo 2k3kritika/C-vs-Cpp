@@ -6,7 +6,6 @@
 * STL algorithms (sort, binary_search, etc.)
 * Less boilerplate, faster coding
 
-[C vs C++ differnce in dsa](/coding_data/C_vs_C++_in_dsa.md)
 ---
 
 # 1. Input / Output
